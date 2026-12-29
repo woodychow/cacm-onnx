@@ -17,6 +17,8 @@ What changed: the format, and the large weights are stored as 16-bit floats. The
 - Input `image`: `(1, 3, 224, 224)` float32: one picture, RGB, 224 × 224. It must be **linear** (no gamma) and divided by its largest value.
 - Output `light`: `(1, 3)`: the RGB color of the light for that picture, for one pass.
 
+The first `1` is the number of pictures. This file takes one at a time.
+
 CACM runs three passes. Each one divides the light found so far out of the picture, and the three lights multiply into the answer:
 
 ```python
