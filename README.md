@@ -44,5 +44,5 @@ python convert.py --cacm CACM --checkpoint cacm_gehler_loo.pt --out cacm-fp16.on
 
 ## Licenses
 
-- CACM, its weights and this script: [MIT](licenses/CACM-MIT.txt), Copyright (c) 2027 CACM Authors.
+- CACM, its weights and this script: [MIT](LICENSE), Copyright (c) 2027 CACM Authors.
 - CACM contains weights derived from Meta's DINOv3, so the model file is also under the [DINOv3 License](licenses/DINOV3.md). You accept it by using or sharing the file, and you must pass on a copy of it.
