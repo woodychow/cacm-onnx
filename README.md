@@ -1,6 +1,6 @@
 # cacm-onnx
 
-[CACM](https://github.com/NothingIknow/CACM), a white balance model, converted to ONNX. It runs without PyTorch. [NegPy](https://github.com/marcinz606/NegPy) uses it for Auto White Balance.
+[CACM](https://github.com/NothingIknow/CACM), a white balance model, converted to ONNX. It runs without PyTorch.
 
 The converted model is on the [Releases](../../releases) page: `cacm-fp16.onnx`, 607 MB.
 
